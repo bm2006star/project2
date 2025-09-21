@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 – Table & Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1 id="grades-title">Student Grades</h1>
+    </div>
+
+    <div class="navbar">
+        <a href="index.html">Task 1</a>
+        <a href="tribute.html">Task 2</a>
+        <a href="table-form.html">Task 3</a>
+        <a href="#">Task 4</a>
+    </div>
+
+    <div class="content">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Aidana</td>
+                    <td>Math</td>
+                    <td>A</td>
+                </tr>
+                <tr class="highlight-row">
+                    <td>Marat</td>
+                    <td>Physics</td>
+                    <td>B+</td>
+                </tr>
+                <tr>
+                    <td>Alina</td>
+                    <td>History</td>
+                    <td>A-</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Feedback Form</h2>
+        <form class="feedback-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required><br>
+
+            <label for="role">Role:</label>
+            <select id="role">
+                <option>Student</option>
+                <option>Teacher</option>
+                <option>Other</option>
+            </select><br>
+
+            <p>Do you like this website?</p>
+            <label><input type="radio" name="like" value="yes"> Yes</label>
+            <label><input type="radio" name="like" value="no"> No</label><br>
+
+            <label for="comments">Comments:</label>
+            <textarea id="comments"></textarea><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025 Table & Form</p>
+    </div>
+</body>
+
+</html>

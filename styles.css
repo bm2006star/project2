@@ -1,0 +1,185 @@
+/* -------------------------
+   RESTORED global styles
+   (these are the original shared rules — do NOT change them)
+   ------------------------- */
+
+/* General reset */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.header {
+    background: #004466;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.navbar {
+    background: #006699;
+    overflow: hidden;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+}
+
+.navbar a:hover {
+    background: #004466;
+}
+
+/* Default layout classes (used by various pages) */
+.sidebar {
+    float: left;
+    width: 25%;
+    background: #e0e0e0;
+    padding: 15px;
+    min-height: 300px;
+    box-sizing: border-box;
+}
+
+.content {
+    float: right;
+    width: 70%;
+    background: #ffffff;
+    padding: 15px;
+    min-height: 300px;
+    box-sizing: border-box;
+}
+
+.footer {
+    clear: both;
+    background: #004466;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Tribute page portrait + buttons (kept global) */
+.portrait {
+    max-width: 250px;
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn {
+    background: #006699;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    background: #004466;
+}
+
+/* Table and form styling (kept global) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th {
+    background: #006699;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+.highlight-row {
+    background: #ffeb99;
+}
+
+.feedback-form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #f1f1f1;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.feedback-form label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+.feedback-form input,
+.feedback-form select,
+.feedback-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.feedback-form button {
+    margin-top: 15px;
+    background: #006699;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.feedback-form button:hover {
+    background: #004466;
+}
+
+/* -------------------------
+   TASK 1 SCOPED OVERRIDES
+   (only apply to index.html because it wraps content in #task1)
+   ------------------------- */
+
+#task1.row {
+    /* spacing around the two-column area */
+    margin: 20px;
+    overflow: hidden;
+    /* contain floats */
+}
+
+/* Force the sidebar/content widths that match the example,
+   but only for #task1 (so other pages don't change) */
+#task1 .sidebar {
+    float: left;
+    /* left column */
+    width: 20%;
+    /* smaller width so content fits */
+    background: #e0e0e0;
+    padding: 15px;
+    min-height: 300px;
+    box-sizing: border-box;
+}
+
+#task1 .content {
+    float: left;
+    /* sit to the right of the sidebar */
+    width: 75%;
+    /* leaves room (20% + 75% = 95%) */
+    background: #ffffff;
+    padding: 15px;
+    min-height: 300px;
+    box-sizing: border-box;
+    border: 1px solid #ddd;
+}
